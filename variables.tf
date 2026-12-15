@@ -30,13 +30,14 @@ variable "all_zones" {
     { environment = "staging", gcp_region = "us-central1", gcp_zone = "us-central1-f" },
     { environment = "test", gcp_region = "europe-west1", gcp_zone = "europe-west1" },
     { environment = "staging", gcp_region = "europe-west1", gcp_zone = "europe-west1" },
+    { environment = "prod", gcp_region = "europe-north1", gcp_zone = "europe-north1" },
+    { environment = "prod", gcp_region = "europe-west3", gcp_zone = "europe-west3-b" },
+    { environment = "prod", gcp_region = "europe-west4", gcp_zone = "europe-west4" },
+    { environment = "prod", gcp_region = "us-central1", gcp_zone = "us-central1" },
     { environment = "prod", gcp_region = "us-central1", gcp_zone = "us-central1-a" },
     { environment = "prod", gcp_region = "us-central1", gcp_zone = "us-central1-b" },
     { environment = "prod", gcp_region = "us-central1", gcp_zone = "us-central1-c" },
     { environment = "prod", gcp_region = "us-central1", gcp_zone = "us-central1-f" },
-    { environment = "prod", gcp_region = "us-central1", gcp_zone = "us-central1" },
     { environment = "prod", gcp_region = "us-east4", gcp_zone = "us-east4-c" },
-    { environment = "prod", gcp_region = "europe-west3", gcp_zone = "europe-west3-b" },
-    { environment = "prod", gcp_region = "europe-west4", gcp_zone = "europe-west4" },
   ]
 }
